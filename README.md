@@ -1,5 +1,5 @@
 # word-sys (Barın Güzeldemirci)
-**Software Developer | Hardware Specialist | Linux & BSD | treltexx**
+**Software Developer | Hardware Specialist | Linux & BSD | beyond2lte**
 
 * Currently learning & building with Go, Rust, C, and Node.js
 
