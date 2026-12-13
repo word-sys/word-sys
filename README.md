@@ -11,5 +11,5 @@
  
 * Project demo videos on [YouTube Channel (@word-sys)](https://www.youtube.com/@word-sys)
 
-* Project info at [Website: https://word-sys.github.io/](https://word-sys.github.io/)
+* Project info at [website: https://word-sys.github.io/](https://word-sys.github.io/)
 
